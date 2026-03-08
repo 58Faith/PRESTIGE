@@ -1,0 +1,32 @@
+.profile-pic {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: solid black 4px;
+}
+.name {
+    font-style: italic;
+    font-size: 50px;
+    color: rgb(215, 19, 163);
+}
+.copyright {
+    background-color: darkgreen;
+    margin: 0;
+    padding: 0;
+}
+nav {
+    justify-content: space-around;
+    display: flex;
+    width: 100%;
+    background-color: darkgreen;
+    font-size: 40px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: yellowgreen;
+}
